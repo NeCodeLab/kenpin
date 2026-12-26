@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Requires trusted read-only file listing and file-reading tools. Remote reviews require read-only repository access. Does not require executing the target skill."
 metadata:
   author: NeCode
-  version: "0.2.2"
+  version: "1.0.0"
   requires: "Read-only access to the target skill's files. No execution of the target skill."
 ---
 

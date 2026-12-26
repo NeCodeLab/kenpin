@@ -5,7 +5,7 @@
 **スキルの成分表** — 中身を知って、自分で選ぶ。
 Reads the files. Never runs the skill. You decide.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-standard-blue.svg) ![Version](https://img.shields.io/badge/version-v0.2.2-orange.svg)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-standard-blue.svg) ![Version](https://img.shields.io/badge/version-v1.0.0-orange.svg)
 
 by NeCode
 
@@ -38,7 +38,7 @@ Kenpin は安全性の認証や、インストールの合否判定を行いま�
 
 ## 出力例
 
-> この出力例は、Kenpin v0.2.0 で実施したレビューの記録です。現行版は v0.2.2 で、レポートの出し方（v0.2.1）と、成分表への明記などの小さな改善（v0.2.2）が加わっています。確認観点とレポートの形式は変わっていません。
+> この出力例は、Kenpin v0.2.0 で実施したレビューの記録です。現行版は v1.0.0（正式リリース版）で、レポートの出し方などの改善が加わっています。確認観点とレポートの形式は変わっていません。
 
 
 説明用に作った自作のデモスキル「page-summarizer」（Webページを取得して要約ノートを保存するスキル）を、Kenpin v0.2.0 で実際に静的レビューした出力です（2026-12-25）。
